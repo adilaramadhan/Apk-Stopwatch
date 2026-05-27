@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#000000">
+
+    <!-- Lingkaran Timer -->
+    <com.example.stopwacth.CircleTimerView
+        android:id="@+id/circleTimer"
+        android:layout_width="280dp"
+        android:layout_height="280dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp" />
+
+    <!-- Waktu Timer -->
+    <TextView
+        android:id="@+id/tvTimer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="00:00:00"
+        android:textSize="48sp"
+        android:textColor="#FFFFFF"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:layout_alignTop="@id/circleTimer"
+        android:layout_alignBottom="@id/circleTimer"
+        android:gravity="center"/>
+
+    <!-- LIST LAP DI BAWAH LINGKARAN -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvLap"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_below="@id/circleTimer"
+        android:layout_above="@id/layoutButtons"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"/>
+
+    <!-- TOMBOL DI PALING BAWAH -->
+    <LinearLayout
+        android:id="@+id/layoutButtons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:padding="20dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <!-- RESET -->
+        <ImageButton
+            android:id="@+id/btnReset"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_reset"
+            android:background="@android:color/transparent"
+            android:contentDescription="Reset"
+            android:padding="10dp"
+            android:layout_marginEnd="10dp"/>
+
+        <!-- START (LINGKARAN HIJAU) -->
+        <ImageButton
+            android:id="@+id/btnStart"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_start"
+            android:background="@drawable/bg_circle_green"
+            android:contentDescription="Start"
+            android:padding="14dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"/>
+
+        <!-- LAP -->
+        <ImageButton
+            android:id="@+id/btnLap"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_flag"
+            android:background="@android:color/transparent"
+            android:contentDescription="Lap"
+            android:padding="10dp"
+            android:layout_marginStart="10dp"/>
+
+    </LinearLayout>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Adila Ramadhan XII RPL 1"
+        android:textColor="#777777"
+        android:textSize="12sp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"/>
+
+</RelativeLayout>
